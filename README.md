@@ -12,18 +12,29 @@ artifact itself.
 
 ## Install
 
-Copy or symlink this directory into your agent's skills directory. The folder
-name must remain `worldclass`.
+### As a Cursor plugin
+
+Clone this repository into Cursor's local plugin directory — the plugin
+manifest and skill are discovered automatically:
+
+```bash
+git clone https://github.com/jeremyA888/worldclass ~/.cursor/plugins/local/worldclass
+```
+
+### As a plain agent skill
+
+Symlink the skill directory (not the repo root) into your agent's skills
+directory. The folder name must remain `worldclass`.
 
 ```bash
 # Claude Code
-ln -s /path/to/worldclass ~/.claude/skills/worldclass
+ln -s /path/to/worldclass/skills/worldclass ~/.claude/skills/worldclass
 
 # Codex
-ln -s /path/to/worldclass ~/.codex/skills/worldclass
+ln -s /path/to/worldclass/skills/worldclass ~/.codex/skills/worldclass
 
 # Cursor (also discovers Claude/Codex skill directories)
-ln -s /path/to/worldclass ~/.cursor/skills/worldclass
+ln -s /path/to/worldclass/skills/worldclass ~/.cursor/skills/worldclass
 ```
 
 ## Use
