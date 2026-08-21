@@ -1,0 +1,5 @@
+.DS_Store
+
+# Local test/orchestration tooling, not part of the skill
+.beads/
+AGENTS.md
